@@ -1,5 +1,7 @@
 I am Tyler Durden I will not let things I do or have and the content i consume, own me
 
+I am an Alchemist I enjoy transforming my effort 
+
 I am Stoic (I encourage myself to face discomfort and deprive myself from cheap dopamine to improve my life and enrich my experience)
 
 I am a machine (My purpose can only be fulfilled with work)
