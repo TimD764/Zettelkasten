@@ -69,3 +69,6 @@ I'm glad you're so quick on the uptake
 I'll show the futility Of your efforts futile
 Regalia
 Partake
+As long as I draw my breath 
+Fruition
+Presumptuous 
