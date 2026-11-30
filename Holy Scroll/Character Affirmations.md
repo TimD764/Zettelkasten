@@ -17,4 +17,3 @@ I am caretaker (I will keep my place clean)
 I am maintainer (I will take care of myself)
 
 I am Lucie Wonderlock I chose to be silent so my actions would speak on my behalf
-overclocked mind
